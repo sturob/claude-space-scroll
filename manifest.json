@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "Claude Space to Scroll",
+  "version": "1.0.0",
+  "description": "On claude.ai, pressing Space scrolls the page (instead of being captured by the chat input) when the chat input isn't focused.",
+  "content_scripts": [
+    {
+      "matches": ["https://claude.ai/*"],
+      "js": ["content.js"],
+      "run_at": "document_start",
+      "all_frames": false
+    }
+  ]
+}
